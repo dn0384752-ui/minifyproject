@@ -1,0 +1,55 @@
+{
+  "timestamp": "20260619_233348",
+  "created": "2026-06-19T23:33:48.567905",
+  "original_size": 7414,
+  "minified_size": 6689,
+  "files": [
+    {
+      "index": 0,
+      "original_filename": "test_core.py",
+      "minified_filename": "minified_test_core.py",
+      "language": "python",
+      "ext": "py",
+      "original_size": 7414,
+      "minified_size": 6689,
+      "log": {
+        "comments_removed": 0,
+        "empty_lines_removed": 33,
+        "docstrings_removed": 0,
+        "renamed": {
+          "GenericMinifier": "a",
+          "ProjectManager": "b",
+          "PythonMinifier": "c",
+          "check_program_available": "d",
+          "get_icon_for_program": "e",
+          "namespace": "f",
+          "py_projects": "g",
+          "tempfile": "h",
+          "tmp_path": "i",
+          "version": "j",
+          "versions": "k"
+        },
+        "syntax_error": false
+      }
+    }
+  ],
+  "log": {
+    "comments_removed": 0,
+    "empty_lines_removed": 33,
+    "docstrings_removed": 0,
+    "renamed": {
+      "GenericMinifier": "a",
+      "ProjectManager": "b",
+      "PythonMinifier": "c",
+      "check_program_available": "d",
+      "get_icon_for_program": "e",
+      "namespace": "f",
+      "py_projects": "g",
+      "tempfile": "h",
+      "tmp_path": "i",
+      "version": "j",
+      "versions": "k"
+    },
+    "syntax_error": false
+  }
+}

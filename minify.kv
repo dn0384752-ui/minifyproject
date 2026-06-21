@@ -1,0 +1,74 @@
+#:kivy 2.0
+#:import MDFlatButton kivymd.uix.button.MDFlatButton
+#:import MDTabs kivymd.uix.tab.MDTabs
+#:import MDList kivymd.uix.list.MDList
+
+<LanguageTab>:
+    ScrollView:
+        do_scroll_x: False
+        MDList:
+            id: content_list
+
+<MainScreen>:
+    name: 'main'
+
+    MDBoxLayout:
+        md_bg_color: app.theme_cls.bg_normal
+        orientation: 'vertical'
+
+        MDTopAppBar:
+            id: toolbar
+            title: 'MinifyProject'
+            elevation: 0
+
+        MDBoxLayout:
+            orientation: 'horizontal'
+            size_hint_y: None
+            height: '40dp'
+            padding: '8dp'
+            spacing: '8dp'
+
+            MDFlatButton:
+                text: "Новый проект"
+                on_release: app.new_project()
+
+            MDFlatButton:
+                text: "Мульти-проект"
+                on_release: app.new_multi_project()
+
+        MDTabs:
+            id: tabs
+
+<ProjectScreen>:
+    name: 'project'
+
+    MDBoxLayout:
+        md_bg_color: app.theme_cls.bg_normal
+        orientation: 'vertical'
+
+        MDTopAppBar:
+            id: toolbar
+            title: ''
+            elevation: 0
+            left_action_items: [['arrow-left', lambda x: app.go_back()]]
+
+        MDBoxLayout:
+            orientation: 'horizontal'
+            size_hint_y: None
+            height: '40dp'
+            padding: '8dp'
+            spacing: '8dp'
+
+            MDFlatButton:
+                text: "Добавить версию"
+                on_release: app.add_version()
+
+            MDFlatButton:
+                text: "Открыть папку"
+                on_release: app.open_project_folder()
+
+        ScrollView:
+            id: scroll
+            do_scroll_x: False
+            MDList:
+                id: version_list
